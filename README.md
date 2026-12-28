@@ -128,6 +128,6 @@ aditya = {
 
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%"/> -->
 
-/*"Don't just learn ML. Ship ML."*
+<!-- /*"Don't just learn ML. Ship ML."* -->
 
 <!-- </div> --> -->
