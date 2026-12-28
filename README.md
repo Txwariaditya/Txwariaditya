@@ -38,21 +38,21 @@ aditya = {
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
 <!-- ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) -->
 <!-- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) -->
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+<!-- ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ### 🗄️ Data & Backend
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 <!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) -->
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
+<!-- ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) -->
+<!-- 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects --> -->
 
 <!-- ### 💰 Personal Finance Analytics System
 > *The flagship project — end-to-end ML pipeline with real deployment*
 
-- 📥 Excel upload → automatic transaction categorization (classification)
+-  Excel upload → automatic transaction categorization (classification)
 - 📈 Month-end balance prediction (regression)
 - 🚨 Overspending anomaly detection
 - ☁️ Deployed on **AWS EC2 + Docker + S3 + RDS + CloudWatch**
@@ -64,7 +64,7 @@ aditya = {
 
 ---
 
-### 😊 Mood Tracker
+<!-- ### 😊 Mood Tracker
 > *Full-stack web app with ML prediction model — live on EC2*
 
 - Built during Cloud & Network Security coursework
@@ -79,14 +79,14 @@ aditya = {
 ### 📚 Intelligent Study & Productivity Tracker
 > *Track study sessions, predict productivity patterns*
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![ML](https://img.shields.io/badge/-Machine%20Learning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) -->
+<!-- ![ML](https://img.shields.io/badge/-Machine%20Learning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) -->
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats -->
 
-<div align="center">
+<!-- <div align="center"> -->
 
 <!-- <img src="https://github-readme-stats.vercel.app/api?username=Txwariaditya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" height="160"/>
 &nbsp;&nbsp;
@@ -94,11 +94,11 @@ aditya = {
 
 <br/> -->
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Txwariaditya&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=ff6b6b&currStreakLabel=a78bfa" height="160"/>
+<!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=Txwariaditya&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=ff6b6b&currStreakLabel=a78bfa" height="160"/> -->
 
-</div>
+<!-- </div> -->
 
----
+<!-- --- -->
 
 <!-- ## 🗺️ 2025 Roadmap
 
@@ -112,22 +112,22 @@ aditya = {
  -->
 
 
-## 📫 Connect With Me
+<!-- ## 📫 Connect With Me -->
 
-<div align="center">
+<!-- <div align="center"> -->
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/txwariaditya)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Txwariaditya)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:txwariaditya@gmail.com)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/txwariaditya) -->
+<!-- [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Txwariaditya) -->
+<!-- [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:txwariaditya@gmail.com) -->
 
-</div>
+<!-- </div> -->
 
----
+<!-- --- -->
 
-<div align="center">
+<!-- <div align="center"> -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%"/>
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%"/> -->
 
-*"Don't just learn ML. Ship ML."*
+/*"Don't just learn ML. Ship ML."*
 
-</div> -->
+<!-- </div> --> -->
