@@ -62,7 +62,7 @@ aditya = {
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![ML](https://img.shields.io/badge/-Machine%20Learning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) -->
 
----
+<!-- --- -->
 
 <!-- ### 😊 Mood Tracker
 > *Full-stack web app with ML prediction model — live on EC2*
@@ -82,7 +82,7 @@ aditya = {
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) -->
 <!-- ![ML](https://img.shields.io/badge/-Machine%20Learning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) -->
 
----
+<!-- --- -->
 
 <!-- ## 📊 GitHub Stats -->
 
