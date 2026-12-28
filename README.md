@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descAlignY=58&descSize=22&animation=fadeIn" width="100%"/>
 
@@ -130,4 +130,4 @@ aditya = {
 
 *"Don't just learn ML. Ship ML."*
 
-</div>
+</div> -->
